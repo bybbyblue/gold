@@ -18,8 +18,8 @@ TICKERS = {
 START_DATE = "2006-05-01"
 END_DATE = "2026-11-10"  # end ของ yfinance ไม่รวมวันสุดท้าย จึงใส่ +1 วัน
 
-out_dir = Path("data_yahoo")
-out_dir.mkdir(exist_ok=True)
+out_dir = Path("data/raw")
+out_dir.mkdir(parents=True, exist_ok=True)
 
 close_frames = []
 
