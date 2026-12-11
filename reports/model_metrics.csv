@@ -1,0 +1,11 @@
+Period,Model,Ret_RMSE_bps,Ret_MAE_bps,Price_MAE_THB,Price_RMSE_THB,Price_MAPE_pct,Dir_Acc_NonZero_pct,OutOfSample_IC
+2022-2026 (Full WF),Naive Persistence,90.36,55.92,284.7,554.9,0.5592,,
+2022-2026 (Full WF),Historical Drift,90.21,56.02,285.1,554.5,0.5603,54.29,-0.0108
+2022-2026 (Full WF),Ridge Regression,89.94,55.87,284.2,552.8,0.559,55.19,0.0825
+2022-2026 (Full WF),LightGBM,90.2,55.98,284.9,554.4,0.5599,54.29,0.0768
+2022-2026 (Full WF),Ensemble (Ridge+LGBM),90.05,55.92,284.5,553.5,0.5594,54.74,0.0866
+2024-2026 (Bull Surge),Naive Persistence,108.76,69.27,403.8,709.5,0.6929,,
+2024-2026 (Bull Surge),Historical Drift,108.57,69.15,403.5,709.0,0.6919,56.98,-0.0558
+2024-2026 (Bull Surge),Ridge Regression,108.19,68.84,401.8,706.6,0.6889,57.7,0.0906
+2024-2026 (Bull Surge),LightGBM,108.56,69.11,403.2,708.8,0.6915,56.98,0.0863
+2024-2026 (Bull Surge),Ensemble (Ridge+LGBM),108.35,68.97,402.5,707.6,0.6901,57.99,0.0947
